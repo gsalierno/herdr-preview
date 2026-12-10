@@ -1,0 +1,29 @@
+{
+  "place": "right",
+  "size": 560,
+  "overlay": {
+    "kind": "window",
+    "width": 640,
+    "height": 760
+  },
+  "link_handlers": [
+    {
+      "kind": "file",
+      "pattern": "(?i)\\.(pdf|html?|png|jpe?g|webp|gif|svg|md|markdown|json|jsonc|py|js|mjs|cjs|jsx|ts|mts|cts|tsx|ya?ml|toml|sh|bash|zsh|sql|csv|tsv|txt|log|css|scss|less|xml|ini|cfg|conf|env|rs|go|java|kt|swift|c|h|cc|cpp|hpp|rb|php|tf|tfvars|hcl|vue|svelte|proto|graphql)(?:[?#].*)?$"
+    },
+    {
+      "kind": "url",
+      "pattern": "(?i)^https?://"
+    }
+  ],
+  "palette": [
+    {
+      "title": "Open Preview Panel",
+      "command": "mod.open",
+      "args": {
+        "name": "preview"
+      },
+      "words": "preview pdf html markdown code json py url image remote"
+    }
+  ]
+}
